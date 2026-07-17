@@ -1,0 +1,20 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/Base/MyButton.qml</file>
+        <file>qml/Base/MyTextField.qml</file>
+        <file>qml/Base/Style.qml</file>
+        <file>qml/Login/Login.qml</file>
+        <file>qml/Student/StudentMain.qml</file>
+        <file>qml/Teacher/TeacherMain.qml</file>
+        <file>qml/Student/StudentInfo.qml</file>
+        <file>qml/Video/VideoPage.qml</file>
+        <file>video/test.mp4</file>
+        <file>qml/Student/StudentHomework.qml</file>
+        <file>qml/Student/WhiteboardPage.qml</file>
+        <file>qml/Teacher/TeacherCreateCourse.qml</file>
+        <file>qml/Teacher/TeacherPublish.qml</file>
+        <file>qml/Teacher/TeacherGrade.qml</file>
+        <file>qml/Teacher/TeacherClassManager.qml</file>
+        <file>qml/Teacher/TeacherVideoUpload.qml</file>
+    </qresource>
+</RCC>
